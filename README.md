@@ -35,33 +35,33 @@ Building scalable backend systems, distributed applications, and AI-powered solu
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Backend
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### Databases & Distributed Systems
 
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-red?style=for-the-badge&logo=redis&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 ### Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### AI
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ---
 
@@ -70,7 +70,7 @@ Building scalable backend systems, distributed applications, and AI-powered solu
 ### 🚀 Distributed AI Inference Platform
 Spring Boot • RabbitMQ • Redis • FastAPI • Docker • AWS
 
-- Built an asynchronous AI inference platform using distributed worker architecture.
+- Built an asynchronous AI inference platform using a distributed worker architecture.
 - Reduced repeated inference latency from **1.8 s → 420 ms** using Redis caching.
 - Designed concurrent processing with RabbitMQ and Dockerized workers.
 
@@ -103,7 +103,7 @@ Spring Boot • React • WebSockets • MySQL
 - Reduced inference latency from **62 ms → 18 ms**
 - Improved inference throughput by **30%**
 - Automated benchmarking for **15+** multimodal models
-- Achieved **87.2% Accuracy** and **0.91 ROC-AUC**
+- Achieved **87.2% accuracy** and **0.91 ROC-AUC**
 
 ---
 
@@ -111,7 +111,7 @@ Spring Boot • React • WebSockets • MySQL
 
 - Built speech processing pipelines for **30K+ audio samples**
 - Designed automated evaluation workflows
-- Achieved **81.6% F1 Score** and **88.4% ROC-AUC**
+- Achieved **81.6% F1 score** and **88.4% ROC-AUC**
 
 ---
 
@@ -137,7 +137,7 @@ Spring Boot • React • WebSockets • MySQL
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bunnysunny24&theme=github-dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=bunnysunny24&theme=github-dark&hide_border=true"/>
 </p>
 
 ---
@@ -158,19 +158,19 @@ Spring Boot • React • WebSockets • MySQL
 <p align="center">
 
 <a href="https://www.linkedin.com/in/bhavashesh">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/bunnysunny24">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/bunnysunny24/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="mailto:bhavashesh@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
