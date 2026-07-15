@@ -57,10 +57,8 @@ Built speech processing pipelines for 30K+ audio samples · designed automated e
 ### GitHub Stats
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bunnysunny24&show_icons=true&theme=github_dark&hide_border=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bunnysunny24&layout=compact&theme=github_dark&hide_border=true"/>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=bunnysunny24" alt="GitHub Streak" /></a>
 </p>
-
 ---
 
 ### Connect
