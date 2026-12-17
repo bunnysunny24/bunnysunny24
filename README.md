@@ -1,70 +1,34 @@
-<h1 align="center">Hi 👋, I'm Dachapalli Bhavashesh</h1>
+<!-- All artwork lives in /assets, so nothing on this page depends on an outside service. -->
 
-<h3 align="center">Software Engineer • Backend Systems • Distributed Systems • Applied AI</h3>
+<img src="assets/hero.svg" width="100%" alt="Bhavashesh. Backend systems, message queues and applied AI. A rabbit hops across the letters of the name at sunrise." />
 
-<p align="center">
-Building scalable backend systems, distributed applications, and AI-powered solutions.
-</p>
+I'm **Dachapalli Bhavashesh**, a computer science undergrad at SRM Institute of Science and Technology (CGPA 9.56/10). I'm exploring distributed systems, cloud architecture and Kubernetes, and I'm **open to software engineering internships**.
 
-<p align="center">
-  <a href="https://github.com/bunnysunny24">
-    <img src="https://komarev.com/ghpvc/?username=bunnysunny24&label=Profile%20Views&color=0e75b6&style=flat" />
-  </a>
-</p>
+**[LinkedIn](https://www.linkedin.com/in/bhavashesh)** &nbsp;&nbsp; **[LeetCode](https://leetcode.com/u/bunnysunny24/)** &nbsp;&nbsp; **[Email](mailto:bhavashesh@gmail.com)**
 
----
+## How I build
 
-### About Me
+<img src="assets/burrow.svg" width="100%" alt="My stack drawn as a rabbit burrow. API: Java, Spring Boot, Spring Security, JWT. Queue: RabbitMQ. Workers: Python, PyTorch, OpenCV, Transformers. Storage: Redis, PostgreSQL, MySQL, Hibernate. Dug with Docker, AWS and GitHub Actions." />
 
-- 🎓 B.Tech Computer Science @ **SRM Institute of Science and Technology** — CGPA: **9.56/10**
-- 🔬 Samsung PRISM Research Intern | 🎙️ IIT Palakkad AGNI Research Fellow
-- 🌱 Currently exploring **Distributed Systems, Cloud Architecture & Kubernetes**
-- 🌍 Open to **Software Engineering Internship** opportunities
+## 62 ms to 18 ms
 
----
+<img src="assets/race.svg" width="100%" alt="A tortoise and a rabbit race to scale: 62 ms inference before, 18 ms after." />
 
-### Tech Stack
+**Samsung PRISM, research intern.** I cut model inference latency from 62 ms to 18 ms and raised throughput by 30%. I also automated benchmarking across 15+ multimodal models. Results: 87.2% accuracy and 0.91 ROC-AUC.
 
-**Languages:** ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+**IIT Palakkad, AGNI research fellow.** I built speech pipelines for 30K+ audio samples with automated evaluation. Results: 81.6% F1 and 88.4% ROC-AUC.
 
-**Backend:** ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Databases & Messaging:** ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-
-**Cloud & DevOps:** ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**AI:** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
----
-
-### Experience
-
-**Samsung PRISM Research Intern**
-Reduced inference latency from 62 ms → 18 ms · improved throughput by 30% · automated benchmarking across 15+ multimodal models · 87.2% accuracy, 0.91 ROC-AUC
-
-**IIT Palakkad AGNI Research Fellow**
-Built speech processing pipelines for 30K+ audio samples · designed automated evaluation workflows · 81.6% F1 score, 88.4% ROC-AUC
-
----
-
-### Achievements
-
-🥇 Top 3 — Red Bull Basement &nbsp;·&nbsp; 🥈 2nd Runner-Up — Enduraverse'25 &nbsp;·&nbsp; 🏅 Top 10 Finalist — TEM-E-THON'25
-💻 250+ DSA problems solved &nbsp;·&nbsp; ☁️ AWS Certified Cloud Practitioner &nbsp;·&nbsp; 📚 GitHub Foundations Certified &nbsp;·&nbsp; Open Source Contributor (JHipster)
-
----
-
-### GitHub Stats
+## Things I've built
 
 <p align="center">
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=bunnysunny24" alt="GitHub Streak" /></a>
+  <a href="https://github.com/bunnysunny24/Distributed-AI-Inference-Orchestration-Platform"><img src="assets/project-inference.svg" width="49%" alt="Distributed AI inference: RabbitMQ feeds three model workers, Redis skips repeats" /></a>
+  <a href="https://github.com/bunnysunny24/Event-Driven-Congestion"><img src="assets/project-acorp.svg" width="49%" alt="ACORP traffic planner: forecasts event-day jams in Bengaluru and assigns officers" /></a>
+  <a href="https://github.com/bunnysunny24/DeepFake-Audio-Detection"><img src="assets/project-deepfake.svg" width="49%" alt="Deepfake detector: checks the voice against the face to catch faked video" /></a>
+  <a href="https://github.com/bunnysunny24/AgriSync"><img src="assets/project-agrisync.svg" width="49%" alt="AgriSync: spots crop disease from a photo and sells the harvest on a blockchain marketplace" /></a>
 </p>
 
-### Connect
+## Flags planted
 
-<p align="center">
-<a href="https://www.linkedin.com/in/bhavashesh"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/bunnysunny24"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/u/bunnysunny24/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
-<a href="mailto:bhavashesh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-</p>
+<img src="assets/night.svg" width="100%" alt="Top 3 at Red Bull Basement, 2nd runner-up at Enduraverse '25, top 10 finalist at TEM-E-THON '25" />
+
+AWS Certified Cloud Practitioner. GitHub Foundations certified. JHipster open source contributor. 250+ DSA problems solved.
